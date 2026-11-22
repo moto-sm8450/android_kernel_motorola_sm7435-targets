@@ -88,9 +88,9 @@ def target_kernel_dist(tv, kernel_path, packages):
         name = "{}_dist_files".format(tv),
         srcs = packages + [
             # Mixed build: Additional GKI artifacts.
-            "//vendor/qcom/kernel:kernel_aarch64",
-            "//vendor/qcom/kernel:kernel_aarch64_modules",
-            "//vendor/qcom/kernel:kernel_aarch64_images_system_dlkm_image",
+            "//vendor/motorola/kernel:kernel_aarch64",
+            "//vendor/motorola/kernel:kernel_aarch64_modules",
+            "//vendor/motorola/kernel:kernel_aarch64_images_system_dlkm_image",
         ],
         strip_prefix = strip_prefix.files_only(),
     )
