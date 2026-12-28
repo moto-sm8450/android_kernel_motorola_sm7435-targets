@@ -142,7 +142,38 @@ MOTO_PRODUCTS_PARROT = {
     },
 }
 
-MOTO_PRODUCTS_WAIPIO = {}
+MOTO_PRODUCTS_WAIPIO = {
+    "bronco": {
+        "modules": [
+            "%p/motorola/drivers/input/misc/rbs_fod_mmi:%b_rbs_fod_mmi",
+            "%p/motorola/drivers/input/touchscreen/goodix_berlin_mmi:%b_goodix_brl_mmi",
+            "%p/motorola/drivers/misc/sx937x_multi:%b_sx937x_multi",
+            "%p/motorola/drivers/regulator/wl2864c:%b_wl2864c",
+            "%p/nxp/opensource/driver:%b_nxp-nci",
+        ],
+    },
+    "eqs": {
+        "modules": [
+            "%p/motorola/drivers/input/misc/rbs_fod_mmi:%b_rbs_fod_mmi",
+            "%p/motorola/drivers/input/touchscreen/goodix_berlin_mmi:%b_goodix_brl_mmi",
+            "%p/motorola/drivers/misc/sx937x_multi:%b_sx937x_multi",
+            "%p/motorola/drivers/regulator/wl2868c:%b_wl2868c",
+            "%p/st/opensource/driver:%b_stm_nfc_i2c",
+        ],
+    },
+    "zeekr": {
+        "modules": [
+            "%p/motorola/drivers/input/misc/fpc_fps_mmi:%b_fpc1020_mmi",
+            "%p/motorola/drivers/input/touchscreen/focaltech_touch_v3:%b_focaltech_v3",
+            "%p/motorola/drivers/input/touchscreen/goodix_berlin_mmi:%b_goodix_brl_mmi",
+            "%p/motorola/drivers/misc/sx937x_multi:%b_sx937x_multi",
+            "%p/motorola/drivers/power/cw2217b_fg_mmi:%b_cw2217b_fg_mmi",
+            "%p/motorola/drivers/power/sgm4154x_charger_lite:%b_sgm4154x_charger_lite",
+            "%p/motorola/drivers/regulator/wl2864c:%b_wl2864c",
+            "%p/nxp/opensource/driver:%b_nxp-nci",
+        ],
+    },
+}
 
 moto_kernel_package(
     msm_target = "parrot",
