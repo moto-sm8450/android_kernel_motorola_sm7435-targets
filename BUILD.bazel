@@ -9,6 +9,7 @@ package(
 )
 
 COMMON_HEADERS = [
+    "%p/nxp/opensource/driver:nfc_uapi_headers",
     "%p/qcom/opensource/audio-kernel:audio_uapi_headers",
     "%p/qcom/opensource/dataipa:dataipa_uapi_headers",
     "%p/qcom/opensource/display-drivers:uapi_headers",
